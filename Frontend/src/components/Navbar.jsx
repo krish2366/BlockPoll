@@ -1,5 +1,5 @@
 import React from "react";
-import { useBlockPoll } from "../context/BlockPollContext";
+import { useBlockPoll } from "../context/BlockPollContext.jsx";
 
 const Navbar = () => {
   const { connectWallet, currentAccount } = useBlockPoll();

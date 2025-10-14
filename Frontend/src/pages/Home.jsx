@@ -1,25 +1,12 @@
-import React, { useEffect } from "react";
-import { useBlockPoll } from "../context/BlockPollContext";
-import CandidateCard from "../components/CandidateCard";
+import { useBlockPoll } from "../context/BlockPollContext.jsx";
+import CandidateCard from "../components/CandidateCard.jsx";
 import {
-  RadarChart,
-  PolarGrid,
-  PolarAngleAxis,
-  PolarRadiusAxis,
-  Radar,
   Tooltip,
   ResponsiveContainer,
   PieChart,
   Pie,
   Cell,
   Legend,
-  RadialBarChart,
-  RadialBar,
-  AreaChart,
-  Area,
-  XAxis,
-  YAxis,
-  CartesianGrid,
 } from "recharts";
 
 const Home = () => {

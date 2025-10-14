@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { useBlockPoll } from "../context/BlockPollContext";
+import { useBlockPoll } from "../context/BlockPollContext.jsx";
 
 const CandidateCard = ({ id, name, voteCount }) => {
   const { voteCandidate, isLoading, hasVoted, votingId } = useBlockPoll();
